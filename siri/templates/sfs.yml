@@ -1,0 +1,21 @@
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: mysfs1
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: ecom
+  template:
+    metadata:
+      name: mytem1
+      labels:
+        app: ecom
+    spec:
+      containers:
+        - name: con1
+          image: srinuas/ecom2:httpd
+          ports:
+            - containerPort: 80

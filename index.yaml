@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  siri:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-01-28T12:45:20.100712972Z"
+    description: A Helm chart for Kubernetes
+    digest: 134ee09f959f84953c58e12de0e66ae5314f9fbd1341b4a2c6f2897ce095dcfa
+    name: siri
+    type: application
+    urls:
+    - siri/siri-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-01-28T12:45:20.100303251Z"
